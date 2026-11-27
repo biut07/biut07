@@ -1,16 +1,51 @@
-## Hi there 👋
+👋 Olá! Eu sou @biut07
+💻 Desenvolvedor | Tecnologia | Inovação
 
-<!--
-**biut07/biut07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo ao meu GitHub! 🚀
 
-Here are some ideas to get you started:
+Sou apaixonado por tecnologia, desenvolvimento de software e por transformar ideias em soluções através da programação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estou sempre buscando aprender novas tecnologias, desenvolver projetos e evoluir como desenvolvedor.
+
+🚀 Sobre mim
+💻 Explorando o mundo do desenvolvimento de software.
+📚 Sempre aprendendo e aprimorando minhas habilidades.
+🛠️ Desenvolvendo projetos e experimentando novas tecnologias.
+🎯 Focado em evolução contínua e boas práticas de programação.
+📊 GitHub Analytics
+
+<div align="center">
+
+!GitHub Stats
+
+!Top Languages
+
+!GitHub Streak
+
+</div>
+
+🐍 Minhas contribuições
+
+<div align="center">
+
+!Snake animation
+
+</div>
+
+🌐 Onde me encontrar
+
+<div align="center">
+
+![GitHub](https://img.shields.io/badge/GitHub-biut07-181717?style=for-the-badge&logo=github)
+
+</div>
+
+<div align="center">
+
+⭐ Obrigado pela visita!
+
+"A melhor maneira de prever o futuro é construí-lo."
+
+!Profile Views
+
+</div>
