@@ -51,7 +51,7 @@ Tenho interesse em tecnologia, desenvolvimento de software, análise de dados e 
 
 **💳 SBSP — Fintech**
 
-Desenvolvimento de uma aplicação conceitual de fintech, com interface desktop, integração com APIs para consulta de clientes e verificação de transações financeiras.
+Desenvolvimento de uma aplicação conceitual de fintech, integração com APIs para consulta de clientes e verificação de transações financeiras.
 
 Tecnologias: JavaScript, HTML, CSS e APIs.
 
